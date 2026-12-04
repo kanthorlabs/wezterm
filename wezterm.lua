@@ -129,6 +129,11 @@ config.keys = {
     action = wezterm.action.SendString("\x05"),
   },
   {
+    key = "Enter",
+    mods = "SHIFT",
+    action = wezterm.action.SendString("\n"),
+  },
+  {
     key = "LeftArrow",
     mods = "CMD|SHIFT",
     action = wezterm.action.MoveTabRelative(-1),
